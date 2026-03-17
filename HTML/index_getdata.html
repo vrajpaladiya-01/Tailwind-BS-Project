@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Get Consultation | PrimeEstate</title>
+<script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gray-50 text-gray-700">
+
+<!-- ================= NAVBAR ================= -->
+<header class="bg-[#0f172a] text-white sticky top-0 z-50 shadow-md">
+  <div class="max-w-7xl mx-auto px-6">
+    <div class="flex justify-between items-center py-4">
+
+      <a href="index.html" class="text-2xl font-bold tracking-wide">
+        Prime<span class="text-[#f59e0b]">Estate</span>
+      </a>
+
+      <nav class="hidden md:flex space-x-8 text-sm font-medium">
+        <a href="../HTML/index_Home.html" class="hover:text-[#f59e0b] transition">Home</a>
+        <a href="../HTML/index_About.html" class="hover:text-[#f59e0b] transition">About</a>
+        <a href="../HTML/index_Services.html" class="hover:text-[#f59e0b] transition">Services</a>
+        <a href="../HTML/index_Properties.html" class="hover:text-[#f59e0b] transition">Properties</a>
+        <a href="../HTML/index_Contact.html" class="hover:text-[#f59e0b] transition">Contact</a>
+      </nav>
+
+      <a href="../HTML/index_getdata.html"
+         class="hidden md:inline-block bg-[#f59e0b] px-5 py-2 rounded-lg shadow text-white">
+         Get Consultation
+      </a>
+    </div>
+  </div>
+</header>
+
+
+<!-- ================= PAGE HEADER ================= -->
+<section class="bg-[#0f172a] text-white py-16 text-center">
+  <h1 class="text-4xl md:text-5xl font-bold">
+    Schedule Your Consultation
+  </h1>
+  <p class="mt-4 text-gray-300 max-w-2xl mx-auto">
+    Fill out the form below and our experts will contact you within 24 hours.
+  </p>
+</section>
+
+
+<!-- ================= CONSULTATION FORM SECTION ================= -->
+<section class="py-16">
+  <div class="max-w-5xl mx-auto px-6">
+
+    <div class="bg-white p-10 rounded-2xl shadow hover:shadow-2xl transition duration-300">
+
+      <h2 class="text-2xl font-bold text-[#0f172a] mb-8 text-center">
+        Consultation Registration Form
+      </h2>
+
+      <form class="grid md:grid-cols-2 gap-6">
+
+        <!-- FULL NAME -->
+        <div>
+          <label class="block mb-2 font-medium">Full Name</label>
+          <input type="text"
+                 class="w-full border border-gray-300 p-3 rounded-lg focus:outline-none focus:ring-2 focus:ring-[#f59e0b] transition"
+                 placeholder="Enter your full name">
+        </div>
+
+        <!-- EMAIL -->
+        <div>
+          <label class="block mb-2 font-medium">Email Address</label>
+          <input type="email"
+                 class="w-full border border-gray-300 p-3 rounded-lg focus:outline-none focus:ring-2 focus:ring-[#f59e0b] transition"
+                 placeholder="Enter your email">
+        </div>
+
+        <!-- PHONE -->
+        <div>
+          <label class="block mb-2 font-medium">Phone Number</label>
+          <input type="tel"
+                 class="w-full border border-gray-300 p-3 rounded-lg focus:outline-none focus:ring-2 focus:ring-[#f59e0b] transition"
+                 placeholder="Enter your phone number">
+        </div>
+
+        <!-- PROPERTY TYPE -->
+        <div>
+          <label class="block mb-2 font-medium">Property Type</label>
+          <select class="w-full border border-gray-300 p-3 rounded-lg focus:outline-none focus:ring-2 focus:ring-[#f59e0b] transition">
+            <option>Residential</option>
+            <option>Commercial</option>
+            <option>Apartment</option>
+            <option>Villa</option>
+          </select>
+        </div>
+
+        <!-- INVESTMENT BUDGET -->
+        <div>
+          <label class="block mb-2 font-medium">Investment Budget</label>
+          <input type="text"
+                 class="w-full border border-gray-300 p-3 rounded-lg focus:outline-none focus:ring-2 focus:ring-[#f59e0b] transition"
+                 placeholder="e.g. $300,000 - $500,000">
+        </div>
+
+        <!-- PREFERRED DATE -->
+        <div>
+          <label class="block mb-2 font-medium">Preferred Consultation Date</label>
+          <input type="date"
+                 class="w-full border border-gray-300 p-3 rounded-lg focus:outline-none focus:ring-2 focus:ring-[#f59e0b] transition">
+        </div>
+
+        <!-- MESSAGE (Full Width) -->
+        <div class="md:col-span-2">
+          <label class="block mb-2 font-medium">Additional Details</label>
+          <textarea rows="4"
+                    class="w-full border border-gray-300 p-3 rounded-lg focus:outline-none focus:ring-2 focus:ring-[#f59e0b] transition"
+                    placeholder="Describe your requirements..."></textarea>
+        </div>
+
+        <!-- SUBMIT BUTTON -->
+        <div class="md:col-span-2">
+          <button
+            class="w-full bg-[#f59e0b] text-white py-3 rounded-lg font-semibold hover:bg-orange-500 transition duration-300">
+            Submit Consultation Request
+          </button>
+        </div>
+
+      </form>
+
+    </div>
+
+  </div>
+</section>
+
+
+<!-- ================= CTA SECTION ================= -->
+<section class="py-16 bg-[#0f172a] text-white text-center">
+  <h2 class="text-3xl font-bold mb-4">
+    Want Immediate Assistance?
+  </h2>
+  <p class="mb-6 text-gray-300">Call us directly for faster response.</p>
+  <a href="contact.html"
+     class="bg-[#f59e0b] px-6 py-3 rounded-lg font-semibold hover:bg-orange-500 transition duration-300">
+     Contact Support
+  </a>
+</section>
+
+
+<!-- ================= FOOTER ================= -->
+<footer class="bg-gray-900 text-gray-400 py-12 text-center">
+  <p>© 2026 PrimeEstate. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>

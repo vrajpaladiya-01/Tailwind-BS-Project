@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PrimeEstate - Premium Property Management</title>
+<script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gray-100 text-gray-800 scroll-smooth">
+
+<!-- ================= NAVBAR ================= -->
+<nav class="bg-black text-white fixed w-full z-50 shadow-lg">
+  <div class="container mx-auto flex justify-between items-center p-4 md:p-5">
+
+    <h1 class="text-xl md:text-2xl font-bold tracking-wide">
+      PrimeEstate
+    </h1>
+
+    <!-- Mobile Button -->
+    <input type="checkbox" id="menu-toggle" class="hidden peer">
+    <label for="menu-toggle" class="md:hidden cursor-pointer text-2xl">
+      ☰
+    </label>
+
+    <!-- Desktop Menu -->
+    <ul class="hidden md:flex gap-8 font-medium">
+      <li><a href="#home" class="hover:text-yellow-400 transition">Home</a></li>
+      <li><a href="#about" class="hover:text-yellow-400 transition">About</a></li>
+      <li><a href="#services" class="hover:text-yellow-400 transition">Services</a></li>
+      <li><a href="#properties" class="hover:text-yellow-400 transition">Properties</a></li>
+      <li><a href="#blog" class="hover:text-yellow-400 transition">Blog</a></li>
+      <li><a href="#contact" class="hover:text-yellow-400 transition">Contact</a></li>
+    </ul>
+
+    <!-- CTA -->
+    <a href="#contact" class="hidden md:block bg-yellow-400 text-black px-5 py-2 rounded-lg font-semibold hover:bg-yellow-500 transition">
+      Get Consultation
+    </a>
+  </div>
+
+  <!-- Mobile Menu -->
+  <div class="md:hidden hidden peer-checked:block bg-black text-center py-4 space-y-4">
+    <a href="#home" class="block">Home</a>
+    <a href="#about" class="block">About</a>
+    <a href="#services" class="block">Services</a>
+    <a href="#properties" class="block">Properties</a>
+    <a href="#blog" class="block">Blog</a>
+    <a href="#contact" class="block">Contact</a>
+  </div>
+</nav>
+
+
+<!-- ================= HERO ================= -->
+<section id="home"
+class="min-h-screen bg-cover bg-center flex items-center justify-center text-center text-white pt-20"
+style="background-image:url('https://images.unsplash.com/photo-1600585154340-be6161a56a0c');">
+
+<div class="bg-black bg-opacity-60 p-6 md:p-10 rounded-xl mx-4">
+<h2 class="text-3xl sm:text-4xl md:text-5xl font-bold mb-4 md:mb-6">
+Professional Property Management Solutions
+</h2>
+
+<p class="max-w-xl md:max-w-2xl mx-auto mb-6 text-sm sm:text-base md:text-lg">
+We manage, optimize and grow your real estate investments with premium service and expertise.
+</p>
+
+<div class="flex flex-col sm:flex-row justify-center gap-4 sm:gap-6">
+<a href="#properties"
+class="bg-yellow-400 text-black px-6 py-3 rounded-lg font-semibold hover:scale-105 transition">
+View Properties
+</a>
+
+<a href="#contact"
+class="border border-white px-6 py-3 rounded-lg hover:bg-white hover:text-black transition">
+Contact Us
+</a>
+</div>
+</div>
+</section>
+
+
+<!-- ================= ABOUT ================= -->
+<section id="about" class="py-16 md:py-20 container mx-auto px-6 grid md:grid-cols-2 gap-10 items-center">
+
+<img src="https://images.unsplash.com/photo-1560518883-ce09059eeffa"
+class="rounded-xl shadow-xl hover:scale-105 transition duration-300 w-full">
+
+<div>
+<h3 class="text-2xl md:text-4xl font-bold mb-4 md:mb-6">About PrimeEstate</h3>
+
+<p class="text-gray-600 mb-4 text-sm md:text-base">
+With over 10+ years of experience, we provide complete property lifecycle management.
+</p>
+
+<ul class="space-y-2 text-gray-700 text-sm md:text-base">
+<li>✔ Professional Tenant Screening</li>
+<li>✔ 24/7 Maintenance Support</li>
+<li>✔ Strategic Investment Planning</li>
+</ul>
+</div>
+</section>
+
+
+<!-- ================= SERVICES ================= -->
+<section id="services" class="bg-gray-900 text-white py-16 md:py-20">
+<div class="container mx-auto text-center">
+<h3 class="text-2xl md:text-4xl font-bold mb-10 md:mb-12">Our Services</h3>
+
+<div class="grid sm:grid-cols-2 md:grid-cols-3 gap-6 md:gap-8 px-4">
+
+<div class="bg-gray-800 p-6 md:p-8 rounded-xl hover:scale-105 transition">
+<h4 class="text-lg md:text-xl font-bold mb-3">Property Leasing</h4>
+<p class="text-sm md:text-base">Fast occupancy with verified tenants.</p>
+</div>
+
+<div class="bg-gray-800 p-6 md:p-8 rounded-xl hover:scale-105 transition">
+<h4 class="text-lg md:text-xl font-bold mb-3">Maintenance</h4>
+<p class="text-sm md:text-base">24/7 property maintenance.</p>
+</div>
+
+<div class="bg-gray-800 p-6 md:p-8 rounded-xl hover:scale-105 transition">
+<h4 class="text-lg md:text-xl font-bold mb-3">Consulting</h4>
+<p class="text-sm md:text-base">Maximize ROI with strategies.</p>
+</div>
+
+</div>
+</div>
+</section>
+
+
+<!-- ================= PROPERTIES ================= -->
+<section id="properties" class="py-16 md:py-20">
+<div class="container mx-auto text-center">
+<h3 class="text-2xl md:text-4xl font-bold mb-10 md:mb-12">Featured Properties</h3>
+
+<div class="grid sm:grid-cols-2 md:grid-cols-3 gap-6 px-4">
+
+<div class="bg-white rounded-xl shadow-lg overflow-hidden hover:scale-105 transition">
+<img src="https://images.unsplash.com/photo-1568605114967-8130f3a36994"
+class="h-48 md:h-60 w-full object-cover">
+<div class="p-4 md:p-6">
+<h4 class="text-lg md:text-xl font-bold">$450,000</h4>
+<p class="text-gray-600 text-sm md:text-base">Luxury Villa - New York</p>
+</div>
+</div>
+
+</div>
+</div>
+</section>
+
+
+<!-- ================= CONTACT ================= -->
+<section id="contact" class="bg-black text-white py-16 md:py-20">
+<div class="container mx-auto text-center max-w-lg px-4">
+<h3 class="text-2xl md:text-4xl font-bold mb-6 md:mb-8">
+Schedule a Consultation
+</h3>
+
+<form class="space-y-4">
+<input type="text" placeholder="Your Name"
+class="w-full p-3 rounded-lg text-black text-sm md:text-base">
+
+<input type="email" placeholder="Your Email"
+class="w-full p-3 rounded-lg text-black text-sm md:text-base">
+
+<textarea placeholder="Your Message"
+class="w-full p-3 rounded-lg text-black text-sm md:text-base"></textarea>
+
+<button
+class="bg-yellow-400 text-black w-full py-3 rounded-lg font-semibold hover:bg-yellow-500 transition">
+Send Message
+</button>
+</form>
+</div>
+</section>
+
+
+<!-- ================= FOOTER ================= -->
+<footer class="bg-gray-900 text-gray-400 py-6 text-center text-sm md:text-base">
+© 2026 PrimeEstate. All Rights Reserved.
+</footer>
+
+</body>
+</html>

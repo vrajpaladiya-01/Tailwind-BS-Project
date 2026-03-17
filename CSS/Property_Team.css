@@ -1,0 +1,237 @@
+.drop {
+    position: relative;
+}
+
+.dbtn {
+    display: none;
+}
+
+.dropmenu {
+    display: flex;
+}
+
+.dropmenu a {
+    color: black;
+    padding: 20px 30px;
+    text-decoration: none;
+}
+
+.dropmenu a:hover {
+    background-color: white;
+    color: #6F66EE;
+}
+
+.heroimg{
+    width: 100%;
+    height: 550px;
+    background-image: url("../IMG/visit.jpg");
+    background-color: rgba(0, 0, 0, 0.24);
+    background-blend-mode: overlay;
+    background-position: 10% 30% 30% 0%;
+    border-radius: 50px;
+    margin-top: 70px;
+}
+
+.heroimg h1{
+    font-size: 60px;
+    padding: 100px 500px 0px 50px;
+}
+
+.heroimg p{
+    font-size: 23px;
+    padding: 20px 500px 0px 50px;
+}
+
+.mail{
+    width: 50%;
+    height: 80px;
+    background-color: #F2F2F2;
+    margin:  20px 500px 0px 50px;
+    border-radius: 20px;
+}
+
+.textmail{
+    width: 70%;
+    padding: 15px;
+    margin: 11px 10px 11px 20px;
+    border: none;
+    border-radius: 50px;
+    font-size: 18px;
+}
+
+.rent{
+    font-size: 70px;
+    font-weight: 500;
+}
+
+.bgColor{
+    width: 100%;
+    height: 400px;
+    background-color: #FBECED;
+    border-radius: 30px;
+    border: none;
+}
+
+.bgColor p{
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    font-weight: 700;
+    font-size: 20px;
+}
+
+.key2{
+    width: 100%;
+    height: 700px;
+    background-image: url("../IMG/Stella_Hudson.jpg");
+    background-size: cover;
+    border-radius: 30px;
+}
+
+.contentbox{
+    width: 50%;
+    height: 700px;
+    background-color: #F2F2F2;
+    border-radius: 27px;
+}
+
+.find1{
+    font-size: 45px;
+    font-weight: 700;
+    padding: 120px 20px 0px;
+}
+
+.uli1{
+    font-size: 20px;
+    font-weight: bolder;
+}
+
+.lli{
+    margin-top: 10px;
+}
+
+@media (max-width: 768px) {
+
+    .dbtn {
+        display: block;
+        font-size: 25px;
+        padding: 15px;
+        border: none;
+        background: white;
+        color: black;
+    }
+
+    .dbtn i{
+        background-color: transparent;
+        color: black;
+    }
+
+    .dropmenu {
+        display: none;
+        flex-direction: column;
+        position: absolute;
+        /* background: black; */
+        width: 200px;
+    }
+
+    .dropmenu a {
+        display: block;
+        padding: 15px;
+        text-align: left;
+    }
+
+    .drop:hover .dropmenu {
+        display: block;
+    }
+
+    .rent{
+        font-size: 60px;
+        font-weight: 500;
+    }
+
+    .heroimg{
+        height: 500px;
+        margin-top: 50px;
+        background-position: 30% 30% 30% 10%;
+    }
+
+    .heroimg h1{
+        font-size: 50px;
+        padding: 100px 200px 0px 50px;
+    }
+
+    .heroimg p{
+        font-size: 20px;
+        padding: 10px 200px 0px 50px;
+    }
+
+    .mail{
+        width: 55%;
+        height: 70px;
+        margin:  30px 100px 0px 40px;
+    }
+
+    .textmail{
+        width: 60%;
+        padding: 14px;
+        margin: 7px 0px 11px 20px;
+        font-size: 15px;
+    }
+
+    .btn1{
+        font-size: 15px;
+        border: none;
+        margin-left: 10px;
+    }
+
+    .find1{
+        font-size: 30px;
+        padding: 20px 20px 0px;
+    }
+
+    .linkf{
+        font-size: 19px;
+    }
+}
+
+
+@media screen and (width: 425px) {
+    .heroimg{
+        height: 350px;
+        margin-top: 30px;
+    }
+
+    .heroimg h1{
+        font-size: 30px;
+        padding: 70px 60px 0px 50px;
+    }
+
+    .heroimg p{
+        font-size: 13px;
+        padding: 10px 50px 0px 50px;
+    }
+
+    .rent{
+        font-size: 40px;
+        font-weight: 500;
+    }
+
+    .mail{
+        width: 75%;
+        height: 60px;
+        margin:  20px 0px 0px 40px;
+    }
+
+    .textmail{
+        width: 55%;
+        padding: 10px;
+        margin: 10px 0px 11px 20px;
+        font-size: 12px;
+    }
+
+    .btn1{
+        font-size: 12px;
+        border: none;
+        margin-left: 5px;
+    }
+}

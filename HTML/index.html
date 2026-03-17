@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Property Management</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="font-sans text-gray-800">
+
+<!-- ================= NAVBAR ================= -->
+<header class="fixed w-full top-0 z-50 bg-black/70 backdrop-blur-md">
+  <div class="max-w-7xl mx-auto px-6">
+    <div class="flex justify-between items-center py-4">
+
+      <!-- Logo -->
+      <div class="text-2xl font-bold text-white">
+        PrimeEstate
+      </div>
+
+      <!-- Desktop Menu -->
+      <nav class="hidden md:flex space-x-8 text-white font-medium">
+        <a href="index.html" class="hover:text-yellow-400 ">Home</a>
+        <a href="about.html" class="hover:text-yellow-400 transition">About</a>
+        <a href="services.html" class="hover:text-yellow-400 transition">Services</a>
+        <a href="properties.html" class="hover:text-yellow-400 transition">Properties</a>
+        <a href="blog.html" class="hover:text-yellow-400 transition">Blog</a>
+        <a href="contact.html" class="hover:text-yellow-400 transition">Contact</a>
+      </nav>
+
+      <!-- CTA Button -->
+      <a href="contact.html"
+         class="hidden md:inline-block bg-yellow-400 text-black px-5 py-2 rounded-lg font-semibold hover:bg-yellow-300 transition">
+        Get Consultation
+      </a>
+
+      <!-- Mobile Toggle -->
+      <div class="md:hidden">
+        <input type="checkbox" id="menu-toggle" class="hidden peer">
+        <label for="menu-toggle" class="text-white text-3xl cursor-pointer">
+          ☰
+        </label>
+
+        <!-- Mobile Menu -->
+        <div class="absolute left-0 w-full bg-white shadow-lg hidden peer-checked:block">
+          <div class="flex flex-col p-6 space-y-4 font-medium text-gray-800">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="services.html">Services</a>
+            <a href="properties.html">Properties</a>
+            <a href="blog.html">Blog</a>
+            <a href="contact.html">Contact</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</header>
+
+<!-- ================= HERO ================= -->
+<section class="h-screen bg-cover bg-center relative"
+         style="background-image:url('https://images.unsplash.com/photo-1568605114967-8130f3a36994');">
+
+  <div class="absolute inset-0 bg-black/60"></div>
+
+  <div class="relative z-10 flex items-center justify-center h-full text-center text-white px-6">
+    <div>
+      <h1 class="text-4xl md:text-6xl font-extrabold leading-tight mb-6">
+        Professional Property Management Solutions
+      </h1>
+
+      <p class="max-w-2xl mx-auto mb-8 text-lg text-gray-200">
+        We provide complete property management services tailored to maximize your investment returns.
+      </p>
+
+      <div class="space-x-4">
+        <a href="properties.html"
+           class="bg-yellow-400 text-black px-6 py-3 rounded-lg font-semibold hover:bg-yellow-300 transition">
+          View Properties
+        </a>
+
+        <a href="contact.html"
+           class="border border-white px-6 py-3 rounded-lg hover:bg-white hover:text-black transition">
+          Contact Us
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= ABOUT PREVIEW ================= -->
+<section class="py-20">
+  <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-12 items-center">
+
+    <img src="https://images.unsplash.com/photo-1560518883-ce09059eeffa"
+         class="rounded-xl shadow-lg">
+
+    <div>
+      <h2 class="text-3xl font-bold mb-6">About Our Company</h2>
+
+      <p class="mb-4 text-gray-600">
+        With years of experience in real estate management, we provide reliable and transparent services.
+      </p>
+
+      <ul class="space-y-2 text-gray-600 mb-6">
+        <li>✔ Professional Tenant Screening</li>
+        <li>✔ Maintenance & Repairs</li>
+        <li>✔ Investment Consulting</li>
+      </ul>
+
+      <a href="about.html"
+         class="bg-gray-900 text-white px-6 py-3 rounded-lg hover:bg-gray-700 transition">
+        Learn More
+      </a>
+    </div>
+
+  </div>
+</section>
+
+<!-- ================= SERVICES ================= -->
+<section class="bg-gray-100 py-20">
+  <div class="max-w-7xl mx-auto px-6 text-center">
+
+    <h2 class="text-3xl font-bold mb-12">Our Services</h2>
+
+    <div class="grid md:grid-cols-3 gap-8">
+
+      <div class="bg-white p-8 rounded-xl shadow hover:shadow-lg transition">
+        <h3 class="text-xl font-semibold mb-4">Property Leasing</h3>
+        <p class="text-gray-600">We ensure fast occupancy with verified tenants.</p>
+      </div>
+
+      <div class="bg-white p-8 rounded-xl shadow hover:shadow-lg transition">
+        <h3 class="text-xl font-semibold mb-4">Maintenance Services</h3>
+        <p class="text-gray-600">24/7 maintenance support and repairs.</p>
+      </div>
+
+      <div class="bg-white p-8 rounded-xl shadow hover:shadow-lg transition">
+        <h3 class="text-xl font-semibold mb-4">Investment Consulting</h3>
+        <p class="text-gray-600">Maximize ROI with strategic property planning.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ================= FEATURED PROPERTIES ================= -->
+<section class="py-20">
+  <div class="max-w-7xl mx-auto px-6">
+
+    <h2 class="text-3xl font-bold text-center mb-12">Featured Properties</h2>
+
+    <div class="grid md:grid-cols-3 gap-8">
+
+      <div class="rounded-xl overflow-hidden shadow hover:shadow-lg transition">
+        <img src="https://images.unsplash.com/photo-1572120360610-d971b9d7767c" class="w-full h-60 object-cover">
+        <div class="p-6">
+          <h3 class="text-xl font-semibold">$450,000</h3>
+          <p class="text-gray-600 mb-4">Luxury Villa - New York</p>
+          <a href="property-details.html"
+             class="text-yellow-500 font-semibold hover:underline">
+            View Details
+          </a>
+        </div>
+      </div>
+
+      <div class="rounded-xl overflow-hidden shadow hover:shadow-lg transition">
+        <img src="https://images.unsplash.com/photo-1560184897-ae75f418493e" class="w-full h-60 object-cover">
+        <div class="p-6">
+          <h3 class="text-xl font-semibold">$320,000</h3>
+          <p class="text-gray-600 mb-4">Modern Apartment - Chicago</p>
+          <a href="property-details.html"
+             class="text-yellow-500 font-semibold hover:underline">
+            View Details
+          </a>
+        </div>
+      </div>
+
+      <div class="rounded-xl overflow-hidden shadow hover:shadow-lg transition">
+        <img src="https://images.unsplash.com/photo-1599423300746-b62533397364" class="w-full h-60 object-cover">
+        <div class="p-6">
+          <h3 class="text-xl font-semibold">$580,000</h3>
+          <p class="text-gray-600 mb-4">Family House - Los Angeles</p>
+          <a href="property-details.html"
+             class="text-yellow-500 font-semibold hover:underline">
+            View Details
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ================= CTA ================= -->
+<section class="bg-gray-900 text-white py-16 text-center">
+  <h2 class="text-3xl font-bold mb-6">
+    Ready to Manage Your Property?
+  </h2>
+
+  <a href="contact.html"
+     class="bg-yellow-400 text-black px-8 py-3 rounded-lg font-semibold hover:bg-yellow-300 transition">
+    Schedule Consultation
+  </a>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer class="bg-gray-800 text-gray-300 py-12">
+  <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-4 gap-8">
+
+    <div>
+      <h3 class="text-xl font-bold text-white mb-4">PrimeEstate</h3>
+      <p>Professional property management solutions for investors and homeowners.</p>
+    </div>
+
+    <div>
+      <h4 class="text-white font-semibold mb-4">Quick Links</h4>
+      <ul class="space-y-2">
+        <li><a href="about.html" class="hover:text-yellow-400">About</a></li>
+        <li><a href="services.html" class="hover:text-yellow-400">Services</a></li>
+        <li><a href="contact.html" class="hover:text-yellow-400">Contact</a></li>
+      </ul>
+    </div>
+
+    <div>
+      <h4 class="text-white font-semibold mb-4">Contact</h4>
+      <p>Email: info@primeestate.com</p>
+      <p>Phone: +1 234 567 890</p>
+    </div>
+
+    <div>
+      <h4 class="text-white font-semibold mb-4">Follow Us</h4>
+      <div class="flex space-x-4 text-2xl">
+        <span>🌐</span>
+        <span>📘</span>
+        <span>📷</span>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="text-center mt-10 border-t border-gray-700 pt-6 text-sm">
+    © 2026 PrimeEstate. All Rights Reserved.
+  </div>
+</footer>
+
+</body>
+</html>

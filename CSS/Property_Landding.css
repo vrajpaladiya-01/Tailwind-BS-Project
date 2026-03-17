@@ -1,0 +1,256 @@
+.drop {
+    position: relative;
+}
+
+.dbtn {
+    display: none;
+}
+
+.dropmenu {
+    display: flex;
+}
+
+.dropmenu a {
+    color: black;
+    padding: 20px 30px;
+    text-decoration: none;
+}
+
+.dropmenu a:hover {
+    background-color: white;
+    color: #6F66EE;
+}
+
+.heroimg{
+    width: 100%;
+    height: 550px;
+    background-image: url("../IMG/cartoon_home_img.jpg");
+    background-size: cover;
+    margin-top: 70px;
+}
+
+.heroimg h1{
+    font-size: 60px;
+    padding: 100px 500px 0px 50px;
+}
+
+.heroimg p{
+    font-size: 23px;
+    padding: 20px 500px 0px 50px;
+}
+
+.mail{
+    width: 50%;
+    height: 80px;
+    background-color: #f2f2f2;
+    margin:  20px 500px 0px 50px;
+    border-radius: 20px;
+}
+
+.textmail{
+    width: 70%;
+    padding: 15px;
+    margin: 11px 10px 11px 20px;
+    border: none;
+    border-radius: 50px;
+    font-size: 18px;
+    background-color: white;
+}
+
+.rent{
+    font-size: 70px;
+    font-weight: 500;
+}
+
+
+.img1{
+    width: 100%;
+    height: 300px;
+    background-image: url("../IMG/whitehouse.jpeg");
+    background-size: cover;
+    border: none;
+    border-radius: 30px;
+}
+
+.img2{
+    width: 100%;
+    height: 300px;
+    background-image: url("../IMG/house.jpg");
+    background-size: cover;
+    border: none;
+    border-radius: 30px;
+}
+
+.img3{
+    width: 100%;
+    height: 300px;
+    background-image: url("../IMG/carousel3.jpeg");
+    background-size: cover;
+    border: none;
+    border-radius: 30px;
+}
+
+.img4{
+    width: 100%;
+    height: 300px;
+    background-image: url("../IMG/tower.jpeg");
+    background-size: cover;
+    border: none;
+    border-radius: 30px;
+}
+
+.img5{
+    width: 100%;
+    height: 300px;
+    background-image: url("../IMG/plan.jpeg");
+    background-size: cover;
+    border: none;
+    border-radius: 30px;
+}
+
+.img6{
+    width: 100%;
+    height: 300px;
+    background-image: url("../IMG/dinnertable.jpeg");
+    background-size: cover;
+    border: none;
+    border-radius: 30px;
+}
+
+.text{
+    width: 90%;
+    background-color: white;
+    margin: 195px 20px 0px 20px;
+    border-radius: 30px;
+    padding: 15px 20px 5px;
+}
+
+.text h5{
+    font-weight: 700;
+}
+
+.explore{
+    font-size: 70px;
+    font-weight: 500;
+}
+
+.bgColor{
+    width: 100%;
+    height: 400px;
+    background-color: #F0EFFD;
+    border-radius: 30px;
+    border: none;
+}
+
+.bgColor p{
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    font-weight: 700;
+    font-size: 20px;
+}
+
+.key2{
+    width: 100%;
+    height: 700px;
+    background-image: url("../IMG/cartoon_home_img2.png");
+    background-size: cover;
+    border-radius: 30px;
+}
+
+.contentbox{
+    border-radius: 30px;
+    background-color: #FBECED;
+}
+
+@media screen and (width: 768px) {
+    .dbtn {
+        display: block;
+        font-size: 25px;
+        padding: 15px;
+        border: none;
+        background: white;
+        color: black;
+    }
+
+    .dbtn i{
+        background-color: transparent;
+        color: black;
+    }
+
+    .dropmenu {
+        display: none;
+        flex-direction: column;
+        position: absolute;
+        width: 200px;
+    }
+
+    .dropmenu a {
+        display: block;
+        padding: 15px;
+        text-align: left;
+    }
+
+    .drop:hover .dropmenu {
+        display: block;
+    }
+
+    .heroimg{
+        height: 500px;
+        margin-top: 50px;
+        background-position: 30% 30% 30% 10%;
+    }
+
+    .heroimg h1{
+        font-size: 50px;
+        padding: 100px 200px 0px 50px;
+    }
+
+    .heroimg p{
+        font-size: 20px;
+        padding: 10px 200px 0px 50px;
+    }
+
+    .mail{
+        width: 55%;
+        height: 70px;
+        margin:  30px 100px 0px 40px;
+    }
+
+    .textmail{
+        width: 60%;
+        padding: 14px;
+        margin: 7px 0px 11px 20px;
+        font-size: 15px;
+    }
+}
+
+@media screen and (width: 425px) {
+    .heroimg{
+        height: 350px;
+        margin-top: 30px;
+    }
+
+    .heroimg h1{
+        font-size: 30px;
+        padding: 70px 60px 0px 50px;
+    }
+
+    .heroimg p{
+        font-size: 13px;
+        padding: 10px 50px 0px 50px;
+    }
+
+    .mail{
+        width: 75%;
+        height: 60px;
+        margin:  20px 0px 0px 40px;
+    }
+
+    .textmail{
+        width: 55%;
+        padding: 10px;
+        margin: 10px 0px 11px 20px;
+        font-size: 12px;
+    }
+}
